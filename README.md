@@ -82,6 +82,7 @@ This repository focuses on clean, readable, and efficient implementations.
 | | Merge Sort | $O(n \log n)$ | ✅ |
 | | Quick Sort | $O(n \log n)$ | ✅ |
 | | Heap Sort | $O(n \log n)$ | ✅ |
+| | Shell Sort | $O(n \log n)$ | ❌ |
 | **Searching** | Linear Search | $O(n)$ | ✅ |
 | | Binary Search | $O(\log n)$ (Iterative & Recursive) | ✅ |
 | | Interpolation Search | $O(\log(\log n))$ | ❌ |
