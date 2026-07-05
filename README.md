@@ -18,56 +18,91 @@ This repository is designed to demonstrate understanding of memory management, p
 - [Contributions](#-contributions)
 
 ---
-
-## 🧐 Overview
-
-This repository focuses on clean, readable, and efficient implementations.
-
-* **Modern C++:** Uses C++11/14/17 features where applicable (smart pointers, lambdas, `auto`).
-* **Generic Programming:** Many structures are templated to handle various data types.
-* **Documentation:** Code is heavily commented to explain the logic, not just the syntax.
-
 ---
 
 ## 📂 Directory Structure
 
 ```text
 ├── 📁 Algorithms/
-│   ├── Backtracking/
-│   ├── DynamicProgramming/
-│   ├── Greedy/
+|   |
+│   ├── 📁 DynamicProgramming/
+|   |       ├──  Knapsack.cpp
+|   |       └──  README.md
+|   |
+│   ├── 📁 Greedy/
+|   |       ├──  Dijkstra.cpp
+|   |       ├──  Kruskal.cpp
+|   |       ├──  Prim's.cpp
+|   |       └──  README.md
+│   │       
 │   ├── 📁 Searching/
+|   |       ├──  Binary-Search.cpp
+|   |       ├──  Linear-Search.cpp
+|   |       ├──  Interpolation-Search.cpp
+|   |       ├──  BFS.cpp
+|   |       ├──  DFS.cpp
+|   |       └──  README.md
+|   |
 │   └── 📁 Sorting/
+|           ├──  Bubble-Sort.cpp
+|           ├──  Heap-Sort.cpp
+|           ├──  Insertion-Sort.cpp
+|           ├──  Merge-Sort.cpp
+|           ├──  Quick-Sort.cpp
+|           ├──  Selection-Sort.cpp
+|           ├──  Shell-Sort.cpp
+|           └──  README.md
+|   
 |
 ├── 📁 DataStructures/
+│   |
 │   ├── 📁 Lists/
+|   |   |
 │   |   ├── 📁 SinglyLinkedList/
-|   |   |   └──  Singly-Linked-List.cpp
+|   |   |   ├──  Singly-Linked-List.cpp
+|   |   |   └──  README.md
+|   |   |
 |   |   ├── 📁 DoublyLinkedList/
-|   |   |   └──  Doubly-Linked-List.cpp
+|   |   |   ├──  Doubly-Linked-List.cpp
+|   |   |   └──  README.md
+|   |   |
 |   |   └── 📁 CircularLinkedList/
 |   |       ├──  Singly-Linked-Circular-List.cpp
-|   |       └──  Doubly-Linked-Circular-List.cpp
+|   |       ├──  Doubly-Linked-Circular-List.cpp
+|   |       └──  README.md
+│   |
 |   ├── 📁 Queues/
 |   |   ├── Queue.cpp
-|   |   └── Priority-Queue.cpp
+|   |   ├── Priority-Queue.cpp
+|   |   └──  README.md
+│   |
 |   ├── 📁 Stacks
-|   |   └── Stack.cpp
+|   |   ├── Stack.cpp
+|   |   └──  README.md
+│   |
 │   ├── 📁 Graphs/
-|   |   └── Graph.cpp
+|   |   ├── Graph.cpp
+|   |   └──  README.md
+│   |
 │   ├── 📁 Hashing/
-|   |   └── Hashing.cpp
+|   |   ├── Hashing.cpp
+|   |   └──  README.md
+│   |
 │   ├── 📁 Heaps/
 |   |   ├── MinHeap.cpp
-|   |   └── MaxHeap.cpp
+|   |   ├── MaxHeap.cpp
+|   |   └──  README.md
+│   |
 │   └── 📁 Trees/
 |       ├── Tree.cpp
 |       ├── BinarySearchTree.cpp
-|       └── AVLTree.cpp
+|       ├── AVLTree.cpp
+|       └──  README.md
 │   
 └── LICENCE.md
 │   
 └── README.md
+
 ```
 
 ---
@@ -82,17 +117,15 @@ This repository focuses on clean, readable, and efficient implementations.
 | | Merge Sort | $O(n \log n)$ | ✅ |
 | | Quick Sort | $O(n \log n)$ | ✅ |
 | | Heap Sort | $O(n \log n)$ | ✅ |
-| | Shell Sort | $O(n \log n)$ | ❌ |
+| | Shell Sort | $O(n \log n)$ | ✅ |
 | **Searching** | Linear Search | $O(n)$ | ✅ |
-| | Binary Search | $O(\log n)$ (Iterative & Recursive) | ✅ |
-| | Interpolation Search | $O(\log(\log n))$ | ❌ |
-| **Graphs** | BFS & DFS | Traversal | 🚧 |
-| | Dijkstra's Algorithm | Shortest Path | ❌ |
-| | Kruskal’s Algorithm | MST | ❌ |
-| | Prim’s Algorithm | MST | ❌ |
-| **DP** | Knapsack Problem | 0/1 Knapsack | ❌ |
-| | Longest Common Subsequence | LCS | ❌ |
-| | Matrix Chain Multiplication | Optimization | ❌ |
+| | Binary Search | $O(\log n)$ (Recursive) | ✅ |
+| | Interpolation Search | $O(\log(\log n))$ | ✅ |
+| **Graphs** | BFS & DFS | Traversal | ✅ |
+| | Dijkstra's Algorithm | Shortest Path | ✅ |
+| | Kruskal’s Algorithm | MST | ✅ |
+| | Prim’s Algorithm | MST | ✅ |
+| **DP** | Knapsack Problem | 0/1 Knapsack | ✅ |
 
 > **Legend:** ✅ Completed | 🚧 In Progress | ❌ Todo
 
@@ -102,13 +135,17 @@ This repository focuses on clean, readable, and efficient implementations.
 
 | Category | Data Structures | Status |
 | :--- | :--- | :---: |
-| **Linear** | Linked Lists, Stacks, Queues | 🚧 |
-| **Trees** | Binary Search Trees (BST), AVL Trees, Segment Trees | ❌ |
-| **Heaps** | Min Heap, Max Heap, Priority Queue | ❌ |
-| **Graphs** | Adjacency List, Adjacency Matrix | ❌ |
-| **Hashing** | Hash Map (Chaining/Open Addressing) | ❌ |
+| **Linear** | Linked Lists, Stacks, Queues, Priority Queue | ✅ |
+| **Trees** | Binary Search Trees (BST), AVL Trees | ✅ |
+| | Segment Trees | ❌ |
+| **Heaps** | Min Heap, Max Heap | ✅ |
+| **Graphs** | Adjacency List (Graph) | ✅ |
+| | Adjacency Matrix | ✅ |
+| **Hashing** | Hash Map (Chaining) | ✅ |
+| | Hash Map (Open Addressing) | ❌ |
 
 > **Legend:** ✅ Completed | 🚧 In Progress | ❌ Todo
+
 
 ---
 
