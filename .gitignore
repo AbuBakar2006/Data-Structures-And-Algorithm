@@ -1,0 +1,60 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran compiled modules
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+heap_sort
+bst
+avl
+hashing
+maxheap
+dijkstra
+kruskal
+prim
+knapsack
+circ
+graph
+bfs
+dfs
+stack
+queue
+
+# IDE folders
+.vscode/
+.vs/
+bin/
+obj/
+out/
+x64/
+Debug/
+Release/
+ipch/
+*.sdf
+*.suo
+*.pdb
+*.user
+*.db
